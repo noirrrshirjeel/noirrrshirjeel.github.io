@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raja Shirjeel</title>
+<meta name="description" content="Raja Shirjeel: backend and full-stack Python developer, open-source contributor at FOSSASIA, B.Tech CSE (AI &amp; ML) student.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="shell top-inner">
+    <a class="wordmark" href="#about">raja shirjeel</a>
+    <nav aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#open-source">Open source</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="shell">
+
+  <!-- 1. About me -->
+  <section id="about" class="intro" aria-labelledby="about-h">
+    <img class="portrait" src="assets/raja-shirjeel.jpg" width="520" height="520" alt="Raja Shirjeel">
+    <div class="intro-text">
+      <p class="eyebrow">Pune, India · B.Tech CSE (AI &amp; ML)</p>
+      <h1 id="about-h">Raja Shirjeel</h1>
+      <p class="role">Backend &amp; full-stack Python developer. Open-source contributor at FOSSASIA.</p>
+      <div class="about">
+        <p>I build backends in Python, mostly with Django and Django REST Framework, and put React on the front when a project needs one. My first merged open-source fix was in FOSSASIA's Eventyay, where replacing a speaker's file crashed the API with a 500; I traced it, fixed it and cleaned up the orphaned file.</p>
+        <p>I like tooling that tells you the truth about code. Wobble hunts flaky pytest tests by rerunning them in shuffled orders, and django-migrations-reviewer flags dangerous migrations before they reach a database. Both run their checks deterministically first and only then ask a local model for help.</p>
+        <p>Outside projects I practise data structures and algorithms in C++ on LeetCode and Codeforces, and I am working towards backend and system-design roles.</p>
+      </div>
+      <ul class="quick" aria-label="Contact links">
+        <li><a href="mailto:rajasarjais@gmail.com">Email</a></li>
+        <li><a href="https://github.com/RajaShirjeel" rel="me">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/raja-shirjeel-22b284269/" rel="me">LinkedIn</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2. Skills -->
+  <section id="skills" aria-labelledby="skills-h">
+    <h2 id="skills-h">Skills</h2>
+    <p class="lede">Every skill links to the code that shows it.</p>
+    <dl class="skills">
+      <div>
+        <dt>Languages</dt>
+        <dd>
+          <a href="https://github.com/RajaShirjeel/Wobble">Python</a>
+          <a href="https://github.com/RajaShirjeel/problem-solving">C++</a>
+          <a href="https://github.com/RajaShirjeel/Page-Turner-React">JavaScript</a>
+          <a href="https://github.com/RajaShirjeel/Wobble">TypeScript</a>
+          <a href="https://github.com/RajaShirjeel/Frontend-Projects">HTML &amp; CSS</a>
+        </dd>
+      </div>
+      <div>
+        <dt>Backend</dt>
+        <dd>
+          <a href="https://github.com/RajaShirjeel/Social-Media-App-Django">Django</a>
+          <a href="https://github.com/RajaShirjeel/BlogSphere-REST-API">Django REST Framework</a>
+          <a href="https://github.com/RajaShirjeel/BlogSphere-REST-API">JWT auth</a>
+          <a href="https://github.com/RajaShirjeel/BlogSphere-REST-API">Redis &amp; Celery</a>
+          <a href="https://github.com/RajaShirjeel/Chatting-App-Django">WebSockets (Channels)</a>
+          <a href="https://github.com/fossasia/eventyay/pull/7259">REST API debugging</a>
+        </dd>
+      </div>
+      <div>
+        <dt>Testing &amp; quality</dt>
+        <dd>
+          <a href="https://github.com/RajaShirjeel/Wobble">pytest</a>
+          <a href="https://github.com/S-AI-Projects/algorithms/pull/116">Property-based tests</a>
+          <a href="https://github.com/S-AI-Projects/algorithms/pull/122">Mutation testing</a>
+          <a href="https://github.com/S-AI-Projects/algorithms/pull/118">Test-first refactoring</a>
+          <a href="https://github.com/S-AI-Projects/algorithms/pull/121">Performance measurement</a>
+        </dd>
+      </div>
+      <div>
+        <dt>Frontend</dt>
+        <dd>
+          <a href="https://github.com/RajaShirjeel/Page-Turner-React">React</a>
+          <a href="https://github.com/RajaShirjeel/Page-Turner-React">Redux Toolkit</a>
+          <a href="https://github.com/RajaShirjeel/BMW-Website-Frontend">React Router</a>
+        </dd>
+      </div>
+      <div>
+        <dt>AI tooling</dt>
+        <dd>
+          <a href="https://github.com/RajaShirjeel/django-migrations-reviewer">Local models with Ollama</a>
+          <a href="https://github.com/RajaShirjeel/Wobble">Agent loops with verified output</a>
+          <a href="https://github.com/RajaShirjeel/web-summarizer-extension">Gemini API</a>
+        </dd>
+      </div>
+      <div>
+        <dt>Tools</dt>
+        <dd>
+          <a href="https://github.com/S-AI-Projects/algorithms/pulls?q=is%3Apr+author%3Anoirrrshirjeel">Git &amp; GitHub PR workflow</a>
+          <a href="https://github.com/RajaShirjeel/Wobble">Docker</a>
+          <a href="https://github.com/RajaShirjeel/problem-solving">Data structures &amp; algorithms</a>
+        </dd>
+      </div>
+    </dl>
+  </section>
+
+  <!-- 3. Open-source contributions -->
+  <section id="open-source" aria-labelledby="os-h">
+    <h2 id="os-h">Open-source contributions</h2>
+
+    <div class="repo-head">
+      <h3>S&amp;AI · <a href="https://github.com/S-AI-Projects/algorithms">S-AI-Projects/algorithms</a></h3>
+      <p class="lede">A Python library of classic algorithms (a fork of keon/algorithms). I was assigned ten tasks, R24-T041 to R24-T050, and opened one focused pull request for each. Every PR pins down one function with tests or documentation and ships a <code>check.py</code> runner that exits non-zero on failure.</p>
+    </div>
+
+    <div class="table-wrap">
+      <table class="prs">
+        <thead>
+          <tr><th scope="col">PR</th><th scope="col">Task</th><th scope="col">Function</th><th scope="col">What it does</th><th scope="col">Status</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><a href="https://github.com/S-AI-Projects/algorithms/pull/113">#113</a></td><td>T041</td><td><code>max_profit_naive</code></td><td>Writes down the input/output contract and adds 9 regression tests, including one that the input list is never modified.</td><td><span class="state">open</span></td></tr>
+          <tr><td><a href="https://github.com/S-AI-Projects/algorithms/pull/114">#114</a></td><td>T042</td><td><code>ListNode</code></td><td>Documents the supported boundaries with 15 tests; shows <code>==</code> and <code>repr</code> hit the recursion limit on long lists.</td><td><span class="state">open</span></td></tr>
+          <tr><td><a href="https://github.com/S-AI-Projects/algorithms/pull/115">#115</a></td><td>T043</td><td><code>distance_between_two_points</code></td><td>Cross-checks against a 50-digit <code>Decimal</code> oracle over 625 points; finds and documents an overflow and an underflow.</td><td><span class="state">open</span></td></tr>
+          <tr><td><a href="https://github.com/S-AI-Projects/algorithms/pull/116">#116</a></td><td>T044</td><td><code>reverse_list</code></td><td>Tests the loop invariant by node identity, not value, and proves the tests catch three broken versions.</td><td><span class="state">open</span></td></tr>
+          <tr><td><a href="https://github.com/S-AI-Projects/algorithms/pull/117">#117</a></td><td>T045</td><td><code>int_to_base</code></td><td>Shows the function is pure and repeatable across fresh processes; documents bases 0, 1 and above 36.</td><td><span class="state">open</span></td></tr>
+          <tr><td><a href="https://github.com/S-AI-Projects/algorithms/pull/118">#118</a></td><td>T046</td><td><code>lowest_common_ancestor</code></td><td>Test-first refactor: replaces chained comparisons with a named key range, behaviour unchanged.</td><td><span class="state">open</span></td></tr>
+          <tr><td><a href="https://github.com/S-AI-Projects/algorithms/pull/119">#119</a></td><td>T047</td><td><code>pancake_sort</code></td><td>Adds a flip-by-flip worked example as doctests, checked against a recorded run.</td><td><span class="state">open</span></td></tr>
+          <tr><td><a href="https://github.com/S-AI-Projects/algorithms/pull/120">#120</a></td><td>T048</td><td><code>fizzbuzz</code></td><td>Traces the error path to the exact raising line and finds an unreachable <code>None</code> check.</td><td><span class="state">open</span></td></tr>
+          <tr><td><a href="https://github.com/S-AI-Projects/algorithms/pull/121">#121</a></td><td>T049</td><td><code>tsp</code> (bitmask DP)</td><td>Counts every lookup: measured work matches the exact state formula for n = 1 to 14, backing Θ(2ⁿ·n²).</td><td><span class="state">open</span></td></tr>
+          <tr><td><a href="https://github.com/S-AI-Projects/algorithms/pull/122">#122</a></td><td>T050</td><td><code>topological_sort</code></td><td>Mutation-resistant tests that catch a repeated-edge bug the existing suite let through.</td><td><span class="state">open</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="repo-head">
+      <h3>FOSSASIA · <a href="https://github.com/fossasia/eventyay">fossasia/eventyay</a></h3>
+      <p class="lede">Open-source event management, ticketing and scheduling platform built with Django.</p>
+    </div>
+    <ul class="plain-list">
+      <li>
+        <a href="https://github.com/fossasia/eventyay/pull/7259">#7259</a>
+        <span>Fixed a 500 error when a speaker replaced an uploaded information file, and removed the old file from storage.</span>
+        <span class="state state-merged">merged</span>
+      </li>
+      <li>
+        <a href="https://github.com/fossasia/eventyay/pull/7757">#7757</a>
+        <span>Extends the clean-up to every model that uses <code>FileCleanupMixin</code>, so replaced files are never left behind.</span>
+        <span class="state">open</span>
+      </li>
+    </ul>
+  </section>
+
+  <!-- 4. Projects -->
+  <section id="projects" aria-labelledby="projects-h">
+    <h2 id="projects-h">Projects</h2>
+
+    <article class="project">
+      <header>
+        <h3>Wobble</h3>
+        <p class="links"><a href="https://github.com/RajaShirjeel/Wobble">Code</a><a href="https://wobble-ten.vercel.app">Live site</a></p>
+      </header>
+      <p>A local CLI that hunts order-dependent (flaky) pytest tests. It reruns a suite in shuffled, seeded orders, reports each test's failure rate with a 95% Wilson interval, and shrinks a failing order down to the few earlier tests that cause it.</p>
+      <ul>
+        <li>Runs every experiment in a fresh Python process or a resource-limited Docker container.</li>
+        <li>A local model (Qwen3 via Ollama) can choose follow-up experiments and propose a fix; Wobble verifies every patch in a throwaway copy and never touches your repository.</li>
+        <li>Being packaged for PyPI.</li>
+      </ul>
+      <p class="stack">Python · pytest · Docker · Ollama · TypeScript</p>
+    </article>
+
+    <article class="project">
+      <header>
+        <h3>django-migrations-reviewer</h3>
+        <p class="links"><a href="https://github.com/RajaShirjeel/django-migrations-reviewer">Code</a></p>
+      </header>
+      <p>A static analyser and agent skill that catches risky Django migrations before they hit production: non-nullable fields without defaults, shrinking <code>max_length</code>, destructive column drops.</p>
+      <ul>
+        <li>Deterministic rules decide the risk; a local open-weight model only explains it and drafts a safe rewrite and backfill.</li>
+        <li>Falls back to known safe patterns when no model is available, and never sends schema to a third-party API.</li>
+        <li>Won Best Open-Source AI Project at Hacktoberfest Hack Day Pune 2026.</li>
+      </ul>
+      <p class="stack">Python · Django · Ollama · MIT licensed</p>
+    </article>
+
+    <article class="project">
+      <header>
+        <h3>BlogSphere REST API</h3>
+        <p class="links"><a href="https://github.com/RajaShirjeel/BlogSphere-REST-API">Code</a></p>
+      </header>
+      <p>A community blogging API where users write posts, comment and like content. I rebuild it at each level of DRF, from function views up to viewsets and routers, and keep every older version for comparison.</p>
+      <ul>
+        <li>JWT auth keeps it stateless for any web or mobile client.</li>
+        <li>Object- and model-level permissions, filtering, search and pagination.</li>
+        <li>Redis for caching and as the Celery broker for background jobs.</li>
+      </ul>
+      <p class="stack">Python · Django REST Framework · JWT · Redis · Celery</p>
+    </article>
+
+    <article class="project">
+      <header>
+        <h3>Web Summarizer Extension</h3>
+        <p class="links"><a href="https://github.com/RajaShirjeel/web-summarizer-extension">Code</a></p>
+      </header>
+      <p>A browser extension backed by a Django service. It extracts the article from any page with Newspaper3k and returns a short summary from the Gemini API.</p>
+      <p class="stack">Python · Django · JavaScript · Gemini API</p>
+    </article>
+  </section>
+
+  <!-- 5. Education and achievements -->
+  <section id="education" aria-labelledby="edu-h">
+    <h2 id="edu-h">Education &amp; achievements</h2>
+    <div class="edu">
+      <div>
+        <h3>B.Tech, Computer Science &amp; Engineering (AI &amp; ML)</h3>
+        <p>Newton School of Technology × Ajeenkya DY Patil University, Pune</p>
+      </div>
+      <p class="when">2026 – 2030</p>
+    </div>
+
+    <h3 class="sub">Achievements</h3>
+    <ul class="achievements">
+      <li>
+        <span class="what">Best Open-Source AI Project, Hacktoberfest Hack Day Pune</span>
+        <span class="detail">October 2026. Team project: django-migrations-reviewer.</span>
+        <a href="https://www.linkedin.com/in/raja-shirjeel-22b284269/details/certifications/">Certificate</a>
+      </li>
+      <li>
+        <span class="what">Merged contribution to FOSSASIA Eventyay</span>
+        <span class="detail">Pull request #7259, merged November 2026.</span>
+        <a href="https://github.com/fossasia/eventyay/pull/7259">Pull request</a>
+      </li>
+      <li>
+        <span class="what">250+ data structures and algorithms problems solved</span>
+        <span class="detail">Mostly in C++.</span>
+        <a href="https://leetcode.com/u/rajashirjeel/">LeetCode</a>
+      </li>
+    </ul>
+
+    <h3 class="sub">Certifications</h3>
+    <ul class="achievements">
+      <li>
+        <span class="what">The Ultimate Django Series, Parts 1–3</span>
+        <span class="detail">Code With Mosh · Jul–Sep 2026. DRF, JWT, testing, Celery, Redis, Docker.</span>
+        <a href="https://www.linkedin.com/in/raja-shirjeel-22b284269/details/certifications/">Certificates</a>
+      </li>
+      <li>
+        <span class="what">JavaScript (Intermediate)</span>
+        <span class="detail">HackerRank · Feb 2025</span>
+        <a href="https://www.hackerrank.com/certificates/1badb437ce6d">Verify</a>
+      </li>
+      <li>
+        <span class="what">Learn C++ Programming: Beginner to Advanced</span>
+        <span class="detail">Udemy, Abdul Bari · Dec 2023. C++, data structures and algorithms.</span>
+        <a href="https://www.udemy.com/certificate/UC-cbbfcd22-ddcf-4d4c-804d-862cf1b5419f/">Verify</a>
+      </li>
+      <li>
+        <span class="what">100 Days of Code: The Complete Python Bootcamp</span>
+        <span class="detail">Udemy, Angela Yu · Jan 2024</span>
+        <a href="https://www.udemy.com/certificate/UC-650446bc-399b-4dbb-82fd-2fde0ac37444/">Verify</a>
+      </li>
+      <li>
+        <span class="what">The Complete JavaScript Course: From Zero to Expert</span>
+        <span class="detail">Udemy, Jonas Schmedtmann · Dec 2024</span>
+        <a href="https://www.udemy.com/certificate/UC-e3772ddf-c7ce-491c-a61b-b0eab8afdfaa/">Verify</a>
+      </li>
+    </ul>
+  </section>
+
+  <!-- 6. Contact -->
+  <section id="contact" aria-labelledby="contact-h">
+    <h2 id="contact-h">Contact</h2>
+    <p class="lede">The quickest way to reach me is email.</p>
+    <dl class="contact">
+      <div><dt>Email</dt><dd><a href="mailto:rajasarjais@gmail.com">rajasarjais@gmail.com</a></dd></div>
+      <div><dt>GitHub</dt><dd><a href="https://github.com/RajaShirjeel" rel="me">github.com/RajaShirjeel</a></dd></div>
+      <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/raja-shirjeel-22b284269/" rel="me">linkedin.com/in/raja-shirjeel-22b284269</a></dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer class="shell foot">
+  <p>Raja Shirjeel · Last updated November 2026</p>
+</footer>
+</body>
+</html>
